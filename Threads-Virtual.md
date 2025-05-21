@@ -1,10 +1,6 @@
 # Consulta Hilos Virtuales
 ### Que es un Hilo virtual ?
-
-
-Al igual que un hilo de plataforma, un hilo virtual también es una instancia de java.lang.Thread Sin embargo, un hilo virtual no está vinculado a un hilo específico del sistema operativo. Un hilo virtual sigue ejecutando código en un hilo del sistema operativo. Sin embargo, cuando el código que se ejecuta en un hilo virtual invoca una operación de E/S de bloqueo, el entorno de ejecución de Java suspende el hilo virtual hasta que pueda reanudarse. El hilo del sistema operativo asociado con el hilo virtual suspendido ahora puede realizar operaciones para otros hilos virtuales.
-
-Los hilos virtuales se implementan de forma similar a la memoria virtual. Para simular una gran cantidad de memoria, un sistema operativo asigna un gran espacio de direcciones virtuales a una cantidad limitada de RAM. De igual forma, para simular una gran cantidad de hilos, el entorno de ejecución de Java asigna una gran cantidad de hilos virtuales a una pequeña cantidad de hilos del sistema operativo.
+Un hilo virtual en Java es un tipo de hilo que no está vinculado directamente a un hilo del sistema operativo. A diferencia de los hilos tradicionales, los hilos virtuales se gestionan de manera eficiente, permitiendo que el entorno de ejecución de Java suspenda un hilo cuando realiza operaciones de E/S bloqueantes, liberando así el hilo del sistema operativo para otros hilos virtuales. Esto permite manejar miles o millones de hilos de manera más eficiente sin agotar los recursos del sistema.
 
 A diferencia de los hilos de plataforma, los hilos virtuales suelen tener una pila de llamadas superficiales, que realizan tan solo una llamada de cliente HTTP o una consulta JDBC. Si bien los hilos virtuales admiten variables locales de hilo y variables locales de hilo heredables, conviene considerar su uso con cuidado, ya que una sola JVM puede admitir millones de hilos virtuales.
 
