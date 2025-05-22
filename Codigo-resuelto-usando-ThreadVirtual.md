@@ -14,7 +14,7 @@ public class App {
 
         for (String direccion : urls) {
             TareaUrl tarea = new TareaUrl(direccion);
-            Thread hilo = Thread.startVirtualThread(tarea); // 🧵 Hilo virtual
+            Thread hilo = Thread.startVirtualThread(tarea); // Hilo virtual
             tareas.add(tarea);
             hilos.add(hilo);
         }
