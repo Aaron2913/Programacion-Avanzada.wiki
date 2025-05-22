@@ -22,7 +22,7 @@ public class App {
         for (Thread hilo : hilos) hilo.join();
 
         UtilidadesWeb.exportarResultados("resultados.csv", tareas);
-        System.out.println("✅ Resultados guardados correctamente en el archivo CSV.");
+        System.out.println("Resultados guardados correctamente en el archivo CSV.");
     }
 }
 ```
