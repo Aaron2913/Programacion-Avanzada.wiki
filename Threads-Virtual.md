@@ -24,4 +24,5 @@ thread.join();
 La concurrencia estructurada trata los grupos de tareas relacionadas que se ejecutan en diferentes subprocesos como una sola unidad de trabajo, lo que agiliza el manejo y la cancelación de errores, mejora la confiabilidad y optimiza la observabilidad.
 
 La clase principal de la API de concurrencia estructurada es StructuredTaskScope en el java.util.concurrent  Paquete. Esta clase permite coordinar un grupo de subtareas simultáneamente como una unidad. Con unStructuredTaskScopePor ejemplo, se bifurca cada subtarea, que las ejecuta en su propio hilo individual. Después, se unen como una unidad. Como resultado,StructuredTaskScopeGarantiza que las subtareas se completen antes de que continúe la tarea principal. Alternativamente, puede especificar que la aplicación continúe cuando una subtarea se complete correctamente.
-
+### Opinion Personal
+Los hilos virtuales representan el futuro de la concurrencia en Java: son ligeros, escalables y simplifican mucho el desarrollo de aplicaciones concurrentes. Combinados con la concurrencia estructurada, permiten escribir código más claro, seguro y fácil de mantener. A futuro, serán una herramienta esencial para construir aplicaciones modernas y eficientes
